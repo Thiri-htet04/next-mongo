@@ -1,6 +1,6 @@
 /** @type {import('next').NextConfig} */
 const nextConfig = {
-  basePath: '/app/stock',
+  basePath: '/final-stock',
   experimental: {
     instrumentationHook: true,
   },
